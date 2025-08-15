@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/CancellationToken
+/Application/bin/Debug/net6.0
+/Application/obj
+/.vs
